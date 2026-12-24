@@ -85,8 +85,9 @@
       "blocks": {
         "featured_collection_mKPUzL": {
           "type": "featured_collection",
+          "disabled": true,
           "settings": {
-            "collection": "pattys-christmas-dessert-collection"
+            "collection": ""
           }
         },
         "template--16655251636466__ce618cbd-c7d6-4f13-9429-ba6a7458bfe2-167772166806fbaef8-1": {
